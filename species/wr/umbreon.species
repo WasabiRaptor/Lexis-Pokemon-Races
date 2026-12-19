@@ -18,6 +18,18 @@
 		"/ships/wr/eon/structures/T4.structure", // "/ships/wr/eon/structures/T7.structure",
 		"/ships/wr/eon/structures/T4.structure" // "/ships/wr/eon/structures/T8.structure"
 	],
+	"ai" : {
+		"aiFrames" : "wr/pokemon/ai.png",
+		"portraitFrames" : "wr/pokemon/portrait.png",
+		"staticFrames" : "wr/pokemon/static.png",
+		"questPortrait" : "portraits/wr/pokemonquestportrait.png",
+
+		"directives" : "?replace;5a00b7=df1eb2;740de2=ed50c8;9529ff=ec6ecf;b168fb=ef86d6;dcc6ff=ffe4f9",
+		"messagesConfig" : {
+			"messages" : "/ai/wr/pokemon/messages.config",
+			"default" : "/ai/wr/pokemon/defaultMessage.config"
+		}
+	},
 	"tenantData" : {
 		"colonyTagCriteria":{
 			"bioluminescence" : 8,

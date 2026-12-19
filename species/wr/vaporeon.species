@@ -15,7 +15,7 @@
 		"staticFrames" : "wr/pokemon/static.png",
 		"questPortrait" : "portraits/wr/pokemonquestportrait.png",
 
-		"directives" : "?replace;5a00b7=006ab7;740de2=0d89e2;9529ff=29a1ff;b168fb=68bcfb;dcc6ff=c6ecff",
+		"directives" : "?replace;5a00b7=df1eb2;740de2=ed50c8;9529ff=ec6ecf;b168fb=ef86d6;dcc6ff=ffe4f9",
 		"messagesConfig" : {
 			"messages" : "/ai/wr/pokemon/messages.config",
 			"default" : "/ai/wr/pokemon/defaultMessage.config"
