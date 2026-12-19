@@ -6,6 +6,7 @@ local races = {
 	"wr/espeon",
 	"wr/umbreon",
 	"wr/leafeon",
+	"wr/glaceon",
 	"wr/absol",
 	"wr/luxio",
 	"wr/nickit",
