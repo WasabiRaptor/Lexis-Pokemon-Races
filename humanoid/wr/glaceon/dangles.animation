@@ -1,0 +1,82 @@
+{
+	"globalTagDefaults" : {
+		"hairFrontFrameset" : "",
+		"hairFrontFlippedFrameset" : "",
+		"hairBackFrameset" : "",
+		"hairBackFlippedFrameset" : ""
+	},
+	"animatedParts" : {
+		"stateTypes" : {
+		},
+		"parts" : {
+			"hairBack" : {
+				"properties": {
+					"centered": true,
+					"zLevel": 7,
+					"anchorPart": "head",
+					"processingDirectives" : "<hairDirectives><helmetMaskDirectives>"
+				},
+				"partStates": {
+					"body": {
+						"idle": { "properties": { "image": "<hairBackFrameset>:<personalityIdle><helmetMaskDirectives>", "flippedImage": "<hairBackFlippedFrameset>:<personalityIdle><helmetMaskDirectives>" } },
+						"walk": { "properties": { "image": "<hairBackFrameset>:<body_state>.<body_frame><helmetMaskDirectives>", "flippedImage": "<hairBackFlippedFrameset>:<body_state>.<body_frame><helmetMaskDirectives>" } },
+						"run": "walk",
+						"runbackwards" : "walk",
+						"jump": "walk",
+						"fall": "walk",
+						"duck": "idle",
+						"swim": "walk",
+						"swimIdle" : "walk",
+						"sit": "idle",
+						"lay": "idle"
+					},
+					"tailState": {
+					},
+					"portraitMode" : {
+						"head": { "properties": { "image": "<hairBackFrameset>:<personalityIdle><helmetMaskDirectives>", "flippedImage": "<hairBackFlippedFrameset>:<personalityIdle><helmetMaskDirectives>" } },
+						"bust" : "head"
+					}
+				}
+			},
+			"hairFront" : {
+				"properties": {
+					"centered": true,
+					"zLevel": 17.5,
+					"anchorPart": "head",
+					"processingDirectives" : "<hairDirectives><helmetMaskDirectives>"
+				},
+				"partStates": {
+					"body": {
+						"idle": { "properties": { "image": "<hairFrontFrameset>:<personalityIdle><helmetMaskDirectives>", "flippedImage": "<hairFrontFlippedFrameset>:<personalityIdle><helmetMaskDirectives>" } },
+						"walk": { "properties": { "image": "<hairFrontFrameset>:<body_state>.<body_frame><helmetMaskDirectives>", "flippedImage": "<hairFrontFlippedFrameset>:<body_state>.<body_frame><helmetMaskDirectives>" } },
+						"run": "walk",
+						"runbackwards" : "walk",
+						"jump": "walk",
+						"fall": "walk",
+						"duck": "idle",
+						"swim": "walk",
+						"swimIdle" : "walk",
+						"sit": "idle",
+						"lay": "idle"
+					},
+					"tailState": {
+					},
+					"portraitMode" : {
+						"head": { "properties": { "image": "<hairFrontFrameset>:<personalityIdle><helmetMaskDirectives>", "flippedImage": "<hairFrontFlippedFrameset>:<personalityIdle><helmetMaskDirectives>" } },
+						"bust" : "head"
+					}
+				}
+			}
+
+		}
+	},
+	"transformationGroups" : {
+
+	},
+	"sounds" : {
+
+	},
+	"particleEmitters" : {
+
+	}
+}

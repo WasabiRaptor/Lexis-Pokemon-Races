@@ -44,6 +44,29 @@
 	"buildScripts" : ["/humanoid/opensb/build.lua","/humanoid/wr/build_pokemon.lua"],
 	"createScripts" : ["/species/wr/glaceon.lua"],
 	"humanoidOverrides" : {
+		"useAnimation" : true,
+		"animation" : {
+			"version" : 1,
+			"globalTagDefaults" : {},
+			"includes" : [
+				"/humanoid/wr/quadruped/quadruped.animation",
+				"/humanoid/wr/glaceon/dangles.animation"
+			],
+			"animatedParts" : {
+				"stateTypes" : {},
+				"parts" : {}
+			},
+			"transformationGroups" : {}
+		},
+
+		"identityFramesetTags" : {
+			"hairFrontFrameset" : "dangles/<dangleType>_front.png",
+			"hairBackFrameset" : "dangles/<dangleType>_back.png",
+
+			"hairFrontFlippedFrameset" : "dangles/<dangleType>_front.png",
+			"hairBackFlippedFrameset" : "dangles/<dangleType>_back.png"
+		},
+
 		"particleEmitters": {
 			"deathPoof" : {
 				"particles" : [
@@ -95,24 +118,23 @@
 	},
 	"charGenTextLabels": [
 		"Fur Color", // body color
-		"Leaf Color", // hair type
+		"Hair Color", // hair type
 		"Markings Color", // shirt
 		"Eye Color", // pants
 
-		"Hair Style", // alt option - undy color - facial mask
-		"Leaf Style", // head option - hair color - facial hair
+		"Dangle Style", // alt option - undy color - facial mask
+		"Crest Style", // head option - hair color - facial hair
 		"Color Pattern", // shirt color
 		"-", // pants color
 
 		"Glaceon", // species
 		"Personality" // personality
 	],
-	"leafStyle": [
+	"crestStyle": [
 		"0"
 	],
-	"hairStyle": [
-		"0",
-		"1"
+	"dangleStyle": [
+		"0"
 	],
 	"primaryColor": [
 		"?replace;625242=625242;9e7f53=9e7f53;c7a46c=c7a46c;edd69f=edd69f;", // cream (default)

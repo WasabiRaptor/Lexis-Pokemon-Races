@@ -7,7 +7,7 @@ local function wrap(index, length, secondary, secondaryLength)
 	end
 	return math.abs(index) % length
 end
-function create(name, species, genderIndex, primaryColor, hairStyle, secondaryColor, leafStyle, markingsColor, markingsPattern, eyeColor, _8, personality, bellyColor, hairColor, ...)
+function create(name, species, genderIndex, primaryColor, hairStyle, secondaryColor, dangleStyle, markingsColor, markingsPattern, eyeColor, _8, personality, bellyColor, hairColor, ...)
 	 -- these values are zero indexed!
 
 	local speciesConfig = root.speciesConfig(species)
@@ -17,7 +17,7 @@ function create(name, species, genderIndex, primaryColor, hairStyle, secondaryCo
 	genderIndex = wrap(genderIndex, #speciesConfig.genders)
 	local gender = speciesConfig.genders[genderIndex + 1]
 
-	local hairGroup = gender.hairGroup or speciesConfig.hairGroup or "hair"
+	local hairGroup = gender.hairGroup or speciesConfig.hairGroup or "crest"
 	local hairOptions = gender[hairGroup.."Style"] or speciesConfig[hairGroup.."Style"]
 
 	primaryColor = wrap(primaryColor, #speciesConfig.primaryColor)
@@ -27,7 +27,7 @@ function create(name, species, genderIndex, primaryColor, hairStyle, secondaryCo
 
 
 	hairStyle = wrap(hairStyle, #hairOptions)
-	leafStyle = wrap(leafStyle, #speciesConfig.leafStyle)
+	dangleStyle = wrap(dangleStyle, #speciesConfig.dangleStyle)
 	bellyColor = wrap(bellyColor or markingsPattern, #speciesConfig.bellyColor)
 	hairColor = wrap(hairColor, #speciesConfig.hairColor, markingsPattern, #speciesConfig.bellyColor)
 
@@ -68,10 +68,10 @@ function create(name, species, genderIndex, primaryColor, hairStyle, secondaryCo
 		color = {51, 117, 237, 255},
 	}
 	local parameters = {
-		choices = { genderIndex, primaryColor, hairStyle, secondaryColor, leafStyle, markingsColor, markingsPattern, eyeColor, _8, personality, ... },
+		choices = { genderIndex, primaryColor, hairStyle, secondaryColor, dangleStyle, markingsColor, markingsPattern, eyeColor, _8, personality, ... },
 		--this you can do a lot with, see the humanoid build script
 		identityTags = {
-			leafType = speciesConfig.leafStyle[leafStyle+1]
+			dangleType = speciesConfig.dangleStyle[dangleStyle+1]
 		}
 	}
 	local armor = {
