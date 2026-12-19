@@ -25,10 +25,11 @@
       "frames" : 1,
       "animationCycle" : 0.5,
 
-      "spaceScan" : 0.1,
+      "renderLayer" : "Object-5",
       "anchors" : [ ],
       "collision" : "platform",
-      "collisionSpaces" : [ [-2, 0], [-1, 0], [0, 0], [1, 0], [-2, 9], [-1, 9], [0, 9], [1, 9] ],
+      "collisionSpaces" : [ [-2, 0], [-1, 0], [0, 0], [1, 0], [-2, 7], [-1, 7], [0, 7], [1, 7] ],
+      "spaces" : [ [-2, 0], [-1, 0], [0, 0], [1, 0], [-2, 7], [-1, 7], [0, 7], [1, 7] ],
 
       "sitPosition" : [-8, 8]
     }
