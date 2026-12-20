@@ -7,7 +7,7 @@ local function wrap(index, length, secondary, secondaryLength)
 	end
 	return math.abs(index) % length
 end
-function create(name, species, genderIndex, primaryColor, hairStyle, secondaryColor, dangleStyle, markingsColor, markingsPattern, eyeColor, _8, personality, bellyColor, hairColor, ...)
+function create(name, species, genderIndex, primaryColor, hairStyle, secondaryColor, dangleStyle, markingsColor, markingsPattern, eyeColor, _8, personality, bellyColor, hairColor, earColor, ...)
 	 -- these values are zero indexed!
 
 	local speciesConfig = root.speciesConfig(species)
@@ -30,6 +30,7 @@ function create(name, species, genderIndex, primaryColor, hairStyle, secondaryCo
 	dangleStyle = wrap(dangleStyle, #speciesConfig.dangleStyle)
 	bellyColor = wrap(bellyColor or markingsPattern, #speciesConfig.bellyColor)
 	hairColor = wrap(hairColor, #speciesConfig.hairColor, markingsPattern, #speciesConfig.bellyColor)
+	earColor = wrap(earColor, #speciesConfig.earColor, markingsPattern, #speciesConfig.bellyColor + #speciesConfig.hairColor)
 
 
 	personality = wrap(personality, #humanoidConfig.personalities)
@@ -37,6 +38,7 @@ function create(name, species, genderIndex, primaryColor, hairStyle, secondaryCo
 	local directives = ""
 
 	directives = directives .. (speciesConfig.bellyColor[bellyColor + 1])
+	directives = directives .. (speciesConfig.earColor[earColor + 1])
 	directives = directives .. (speciesConfig.hairColor[hairColor + 1])
 	directives = directives .. (speciesConfig.markingsColor[markingsColor + 1])
 	directives = directives .. (speciesConfig.primaryColor[primaryColor + 1])
@@ -68,7 +70,7 @@ function create(name, species, genderIndex, primaryColor, hairStyle, secondaryCo
 		color = {51, 117, 237, 255},
 	}
 	local parameters = {
-		choices = { genderIndex, primaryColor, hairStyle, secondaryColor, dangleStyle, markingsColor, markingsPattern, eyeColor, _8, personality, ... },
+		choices = { genderIndex, primaryColor, hairStyle, secondaryColor, dangleStyle, markingsColor, markingsPattern, eyeColor, _8, personality, bellyColor, hairColor, earColor, ... },
 		--this you can do a lot with, see the humanoid build script
 		identityTags = {
 			dangleType = speciesConfig.dangleStyle[dangleStyle+1]

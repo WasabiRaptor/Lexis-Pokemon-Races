@@ -32,8 +32,7 @@
 	},
 	"tenantData" : {
 		"colonyTagCriteria":{
-			"nature" : 8,
-			"giantflower" : 8
+			"ice" : 8
 		}
 	},
 
@@ -108,17 +107,18 @@
 		}
 	],
 	"baseColorPalette" : {
-		"primary" : ["9e7f53", "c7a46c", "edd69f"], // main body // 625242 for nose
-		"secondary" : ["33625a", "369d75", "6dbe8d"], // leaves
-		"tertiary" : ["44311c","6d4d28","a07344"], // paws / markings
+		"primary" : ["749ea0", "94bbbd", "b6e5e6"], // main body // 557a7b for nose
+		"secondary" : ["185f7f", "2e7fa4", "30b0d8", "7fdaf6"], // crest / hair
+		"tertiary" : ["1a3750","274c6a","256b88"], // paws / markings
 		"belly" : ["c4afcd", "dac8df", "fbeeff"],
+		"ears" : ["c4afcd", "dac8df", "fbeeff"],
 
 		"flesh" : ["7a235a", "99457a", "a2668c"],
-		"nose" : ["625242"]
+		"nose" : ["557a7b"]
 	},
 	"charGenTextLabels": [
 		"Fur Color", // body color
-		"Hair Color", // hair type
+		"Crest Color", // hair type
 		"Markings Color", // shirt
 		"Eye Color", // pants
 
@@ -137,27 +137,35 @@
 		"0"
 	],
 	"primaryColor": [
-		"?replace;625242=625242;9e7f53=9e7f53;c7a46c=c7a46c;edd69f=edd69f;", // cream (default)
-		"?replace;625242=6f4a1f;9e7f53=c68e50;c7a46c=e7ae6f;edd69f=f7d694;" // brighter cream (shiny)
+		"?replace;557a7b=557a7c;749ea0=749ea1;94bbbd=94bbbe;b6e5e6=b6e5e7;", // lightblue (default)
+		"?replace;557a7b=415a6a;749ea0=525a83;94bbbd=7b9cb4;b6e5e6=94e6ee;", // lightblue (gen4-5)
+		"?replace;557a7b=1073c5;749ea0=525a83;94bbbd=a4c5cd;b6e5e6=e6ffff;", // bluishwhite (gen4-5 shiny)
+		"?replace;557a7b=5085a8;749ea0=79a1bd;94bbbd=adcddb;b6e5e6=e6ffff;" // bluishwhite (shiny)
 	],
 	"secondaryColor": [
-		"?replace;33625a=33625a;369d75=369d75;6dbe8d=6dbe8d;", // green (default)
-		"?replace;33625a=487635;369d75=7db167;6dbe8d=a6d493;", // pale green (anime)
-		"?replace;33625a=08946b;369d75=19c573;6dbe8d=5ae684;", // bright green (shiny)
-		"?replace;33625a=0c6f48;369d75=149260;6dbe8d=18a66e;", // pine green
-		"?replace;33625a=a15f0e;369d75=d88e22;6dbe8d=f4b637;", // autumn yellow
-		"?replace;33625a=94500d;369d75=c27324;6dbe8d=f49537;", // autumn orange
-		"?replace;33625a=9f250e;369d75=cb3e24;6dbe8d=f45537;" // autumn red
+		"?replace;185f7f=185f80;2e7fa4=2e7fa5;30b0d8=30b0d9;7fdaf6=7fdaf7;", // blue (default)
+		"?replace;185f7f=393952;2e7fa4=52629c;30b0d8=529cde;7fdaf6=76b6f0;", // blue (gen4-5)
+		"?replace;185f7f=393952;2e7fa4=2983d5;30b0d8=39cdee;7fdaf6=7cdff5;", // brightblue (gen4-5 shiny)
+		"?replace;185f7f=1866b3;2e7fa4=2b94db;30b0d8=39cdee;7fdaf6=56e4fa;" // brightblue (shiny)
 	],
 	"markingsColor": [
-		"?replace;44311c=44311c;6d4d28=6d4d28;a07344=a07344;" // brown
+		"?replace;1a3750=1a3751;274c6a=274c6b;256b88=256b89;", // darkblueishgreen (default)
+		"?replace;1a3750=22262e;274c6a=31394a;256b88=415a6a;", // darkblueishgreen (gen4-5)
+		"?replace;1a3750=22262e;274c6a=31394a;256b88=1073c5;", // blue (gen4-5 shiny)
+		"?replace;1a3750=06318a;274c6a=084dad;256b88=1073c5;" // blue (shiny)
 	],
 	"eyeColor" : [
-		""
+		"?replace;305767=305767;447080=447080;fdfbff=fdfbff;", // darkbluishgreen (default)
+		"?replace;305767=264380;447080=377199;fdfbff=fdfbff;" // blue (shiny)
 	],
 	"bellyColor": [
-		"?replace;c4afcd=9e7f53;dac8df=c7a46c;fbeeff=edd69f;", // match body (default)
-		"?replace;c4afcd=44311c;dac8df=6d4d28;fbeeff=a07344;" // match markings
+		"?replace;c4afcd=749ea0;dac8df=94bbbd;fbeeff=b6e5e6;", // match body (default)
+		"?replace;c4afcd=1a3750;dac8df=274c6a;fbeeff=256b88;", // match markings
+		"?replace;c4afcd=185f7f;dac8df=2e7fa4;fbeeff=30b0d8;" // match hair
+	],
+	"earColor": [
+		"?replace;257c4f=185f7f;2e9861=2e7fa4;42c17f=30b0d8", // match markings
+		"?replace;257c4f=1a3750;2e9861=274c6a;42c17f=256b88" // match hair
 	],
 	"hairColor" : [
 		""
