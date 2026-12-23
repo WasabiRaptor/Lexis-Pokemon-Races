@@ -7,7 +7,7 @@
   "objectType" : "loungeable",
 
   "description" : "The Captain uses this to fly the ship.",
-  "shortdescription" : "Space Sloop Helm",
+  "shortdescription" : "Eon Ship Helm",
   "race" : "wr/eon",
   "category" : "furniture",
 
@@ -15,23 +15,22 @@
   "orientations" : [
     {
       "image" : "captainschair.png",
-      "imagePosition" : [-12, 0],
-      "frames" : 1,
-      "animationCycle" : 0.5,
+      "imagePosition" : [-8, -8],
+      "renderLayer" : "Object-5",
 
-      "spaceScan" : 0.1,
+      "spaces" : [[0,0],[-1,0],[1,0]],
       "anchors" : [ ],
       "direction" : "right",
-      "sitPosition" : [-12, 20]
+      "sitPosition" : [7, 18]
     }
   ],
 
   "interactAction" : "ScriptPane",
   "interactData" : "/interface/cockpit/cockpit.config",
 
-  "sitOrientation" : "stand",
+  "sitOrientation" : "sit",
   "sitEmote" : "happy",
-  "sitDance" : "warmhands",
+  // "sitDance" : "warmhands",
 
   "sitFlipDirection" : false
 }
