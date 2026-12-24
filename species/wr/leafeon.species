@@ -30,6 +30,7 @@
 			"default" : "/ai/wr/pokemon/defaultMessage.config"
 		}
 	},
+	"effectDirectives" : "?replace;31a6ff=0fa934;9bd4ffFF=23d62e;FEFFFF=cbffa7;",
 	"tenantData" : {
 		"colonyTagCriteria":{
 			"nature" : 8,
@@ -84,7 +85,6 @@
 
 
 	"skull" : "/humanoid/human/dead.png",
-	"effectDirectives" : "?replace;FEFFFFFF=FFFFFFFF;9bd4ffFF=80b3ffFF;31a6ffFF=5476f0FF",
 	"genders" : [
 		{
 			"name" : "male",

@@ -21,7 +21,7 @@
 			"default" : "/ai/wr/pokemon/defaultMessage.config"
 		}
 	},
-	"effectDirectives" : "?replace;31a6ff=ff5900;9bd4ffFF=ffa037;FEFFFF=ffe589;",
+	"effectDirectives" : "?replace;31a6ff=9600b3;9bd4ffFF=49077a;FEFFFF=200038;",
 
 	"nameGen" : [ "/species/humanmalenamegen.config:names", "/species/humanfemalenamegen.config:names" ],
 	"tenantData" : {
