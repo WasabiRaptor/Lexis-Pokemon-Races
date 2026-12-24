@@ -32,10 +32,10 @@
 						"jump": "walk",
 						"fall": "walk",
 						"duck": "idle",
-						"swim": "walk",
-						"swimIdle" : "walk",
-						"sit": { "properties": { "image": "<tailFrameset>:<body_state>.<body_frame>", "zLevel" : 2 } },
-						"lay": "walk"
+						"swim": "idle",
+						"swimIdle" : "idle",
+						"sit" : "idle",
+						"lay" : "idle"
 					},
 					"tailState": {
 					},
